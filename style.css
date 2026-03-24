@@ -1,0 +1,59 @@
+#headingContainer{
+  color:rgb(134, 186, 232);
+  font-size:100px;
+  text-align:center;
+  font-family:sans-serif;
+}
+.spanning{
+  color:rgb(75, 76, 80);
+  font-size:13px;
+  font-family:sans-serif;
+  font-weight:bold;
+}
+.typed-cursor{
+  font-size:20px;
+}
+.spanheading{
+  color:rgb(134, 186, 232);
+  font-family:sans-serif;
+  margin-right:10px;
+}
+#tasktitle{
+  text-align:center;
+  margin-top:20px;
+}
+#boxcontainer{
+  text-align:center;
+}
+#addtask{
+  background-color:rgb(134, 186, 232);
+}
+#newchecktaskid{
+  border-radius:5px;
+  color:black;
+  background-color:rgb(134, 186, 232);
+  display:flex;
+  align-items:center;
+  font-size:15px;
+  padding:10px;
+  flex-grow:1;
+  min-width:0;
+}
+.bi{
+  margin-left:auto;
+}
+#fulltaskid{
+  display:flex;
+  gap:15px;
+  width:80%;
+  justify-content:center;
+  align-items:center;
+  margin-top:20px;
+  margin-left:auto;
+  margin-right:auto;
+}
+#labelid{
+  overflow-wrap:break-word;
+  word-wrap:break-word;
+  min-width:0;
+}
